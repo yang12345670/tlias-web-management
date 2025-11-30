@@ -10,3 +10,12 @@ target/
 
 # macOS
 .DS_Store
+
+# Node / 前端依赖（如果之后加前端）
+node_modules/
+dist/
+build/
+
+# 临时文件
+*.tmp
+*.swp
